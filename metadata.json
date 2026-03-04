@@ -1,0 +1,5 @@
+{
+  "name": "AlgoLens: DSA Visualizer",
+  "description": "An interactive platform to visualize and understand data structures and algorithms through real-time animations.",
+  "requestFramePermissions": []
+}
